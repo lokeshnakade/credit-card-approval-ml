@@ -1,0 +1,10 @@
+## 2️⃣ requirements.txt
+```txt
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+scipy
+imbalanced-learn
+xgboost
